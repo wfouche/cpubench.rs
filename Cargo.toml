@@ -1,0 +1,5 @@
+[dependencies]
+num_cpus = "1.15"
+
+[build-dependencies]
+cc = "1.0"
